@@ -1,0 +1,38 @@
+
+{
+  "@@locale": "ar",
+  "personalizeExperienceTitle": "خصص تجربتك",
+  "personalizeExperienceDescription": "اختر المظهر واللغة المفضلة لديك للبدء بتجربة مريحة ومخصصة تناسب أسلوبك.",
+  "language": "اللغة",
+  "english": "الإنجليزية",
+  "arabic": "العربية",
+  "theme": "المظهر",
+  "letsStart": "لنبدأ",
+    "loginTitle": "تسجيل الدخول إلى حسابك",
+  "createAccountTitle": "إنشاء حسابك",
+  "forgetPasswordTitle": "نسيت كلمة المرور",
+  "enterName": "أدخل اسمك",
+  "enterEmail": "أدخل بريدك الإلكتروني",
+  "enterPassword": "أدخل كلمة المرور",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "forgetPasswordQuestion": "هل نسيت كلمة المرور؟",
+  "login": "تسجيل الدخول",
+  "signUp": "إنشاء حساب",
+  "resetPassword": "إعادة تعيين كلمة المرور",
+  "orDivider": "أو",
+  "loginWithGoogle": "تسجيل الدخول باستخدام Google",
+  "signUpWithGoogle": "إنشاء حساب باستخدام Google",
+  "dontHaveAccount": "ليس لديك حساب؟",
+  "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
+    "nameRequired": "الاسم مطلوب",
+  "invalidNameFormat": "يرجى إدخال اسم صحيح (حروف ومسافات فقط)",
+
+  "emailRequired": "البريد الإلكتروني مطلوب",
+  "invalidEmailFormat": "يرجى إدخال بريد إلكتروني صحيح",
+
+  "passwordRequired": "كلمة المرور مطلوبة",
+  "passwordInvalid": "يجب ألا تقل كلمة المرور عن 8 أحرف وتحتوي على حرف كبير وحرف صغير ورقم ورمز خاص",
+
+  "confirmPasswordRequired": "يرجى تأكيد كلمة المرور",
+  "passwordConfirmationMismatch": "كلمتا المرور غير متطابقتين"
+}

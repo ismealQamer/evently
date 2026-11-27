@@ -1,0 +1,44 @@
+{
+  "@@locale": "en",
+  "personalizeExperienceTitle": "Personalize Your Experience",
+  
+  "personalizeExperienceDescription": "Choose your preferred theme and language to get started with a comfortable, tailored experience that suits your style.",
+  
+  "language": "Language",
+ 
+  "english": "English",
+  
+  "arabic": "Arabic",
+ 
+  "theme": "Theme",
+  
+  "letsStart": "Let’s start",
+  "loginTitle": "Login to your account",
+  "createAccountTitle": "Create your account",
+  "forgetPasswordTitle": "Forget Password",
+  "enterName": "Enter your name",
+  "enterEmail": "Enter your email",
+  "enterPassword": "Enter your password",
+  "confirmPassword": "Confirm your password",
+  "forgetPasswordQuestion": "Forget Password?",
+  "login": "Login",
+  "signUp": "Sign up",
+  "resetPassword": "Reset password",
+  "orDivider": "Or",
+  "loginWithGoogle": "Login with Google",
+  "signUpWithGoogle": "Sign up with Google",
+  "dontHaveAccount": "Don’t have an account ?",
+  "alreadyHaveAccount": "Already have an account?",
+   "nameRequired": "Name is required",
+  "invalidNameFormat": "Please enter a valid name (letters and spaces only)",
+
+  "emailRequired": "Email is required",
+  "invalidEmailFormat": "Please enter a valid email address",
+
+  "passwordRequired": "Password is required",
+  "passwordInvalid": "Password must be at least 8 characters and include uppercase, lowercase, number, and special character",
+
+  "confirmPasswordRequired": "Please confirm your password",
+  "passwordConfirmationMismatch": "Passwords do not match"
+  
+}
